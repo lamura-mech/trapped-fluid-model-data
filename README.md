@@ -3,7 +3,7 @@
 Data, Abaqus input files and scripts for the article
 
 > M. D. P. Lamura, M. I. Ammarullah, M. I. Maula, T. I. Winarni, A. P. Bayuseno, E. van der Heide, J. Jamari,
-> "Load sharing between a hemispherical asperity and a trapped fluid: closed-form solution and finite element analysis",
+> "Load sharing between a hemispherical asperity and a trapped fluid in engineering and implant materials: closed-form solution and finite element analysis",
 > submitted to European Journal of Mechanics - A/Solids.
 
 ## Download
